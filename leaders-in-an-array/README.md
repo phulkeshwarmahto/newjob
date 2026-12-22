@@ -1,0 +1,21 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/leaders-in-an-array/1">Array Leaders</a></h2><h3>Easy</h3><hr>
+<div>
+<p class="first-token" style="--animation-duration: 600ms;" data-path-to-node="0"><span style="font-size: 14pt;"><span class="">Given an array </span><strong data-path-to-node="0" data-index-in-node="15">arr[]</strong> of non-negative integers, find all the leaders in the array.</span></p><ul><li data-path-to-node="1"><span style="font-size: 14pt;">An element is considered a leader if it is greater than or equal to all the elements to its right side. </span></li><li data-path-to-node="1"><span style="font-size: 14pt;">The rightmost element is always a leader.</span></li></ul><p><span style="font-size: 14pt;"><strong>Note</strong>: The leaders must be returned in the same relative order as they appear in the original array.</span></p><p><span style="font-size: 14pt;"><strong>Examples:<br></strong></span></p><pre><span style="font-size: 14pt;"><strong>Input: </strong>arr[] = [16, 17, 4, 3, 5, 2]
+<strong>Output: </strong>[17, 5, 2]<strong>
+Explanation: </strong>Note that there is nothing greater on the right side of 17, 5 and, 2.
+</span></pre><pre><span style="font-size: 14pt;"><strong>Input: </strong>arr[] = [10, 4, 2, 4, 1]
+<strong>Output: </strong>[10, 4, 4, 1]<br><strong>Explanation:</strong> Note that both of the 4s are in output, as to be a leader an equal element is also allowed on the right. side</span></pre><pre><span style="font-size: 14pt;"><strong>Input: </strong>arr[] = [5, 10, 20, 40]<br><strong>Output: </strong>[40]<br><strong>Explanation:</strong> When an array is sorted in increasing order, only the rightmost element is leader.</span></pre><pre><span style="font-size: 14pt;"><strong>Input: </strong>arr[] = [30, 10, 10, 5]<br><strong>Output:</strong> [30, 10, 10, 5]<br><strong>Explanation:</strong> When an array is sorted in non-increasing order, all elements are leaders.</span></pre><div id="professor_prebid-root"></div><div id="professor_prebid-root"></div>
+</div>
+
+<hr>
+
+### 📊 Submission Statistics
+- **Language:** `cpp`
+- **Runtime:** `0.21s`
+- **Memory:** `N/A`
+- **Test Cases:** `1587115620/1 Passed`
+- **Accuracy:** `29.94%`
+- **Submission Date:** Tue, 22 Dec 2026 12:36:42 GMT
+
+---
+*Auto-synced with [LeetGitSyncPro](https://synccode-pro.pages.dev/)*
